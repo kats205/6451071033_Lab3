@@ -1,0 +1,23 @@
+# Local virtual environment
+.venv/
+
+# Local datasets and archive
+Dataset/
+Dataset-*.zip
+
+# Local generated output images
+Output/
+
+# Encrypted course PDF and exported PDF reports (keep local only)
+Tài liệu LAB3.pdf
+*.pdf
+
+# Local Word reports and Office lock files
+6451071033_LAB3_N2.docx
+*.docx
+~$*
+
+# Jupyter / Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.tmp
